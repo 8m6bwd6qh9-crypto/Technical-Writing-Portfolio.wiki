@@ -6,7 +6,10 @@
 
 # My Topic Heading1
 
+Test table
 
+| colhead1 | colhead2 |
+| colrow1 | colrow2 |
 q
 w
 e
