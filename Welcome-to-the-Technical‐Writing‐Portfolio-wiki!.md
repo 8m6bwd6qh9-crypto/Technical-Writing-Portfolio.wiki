@@ -1,7 +1,7 @@
 #Table of Contents
-(Heading 1)[#my-topic-heading1]
-(Heading 2)[#my-topic-heading2]
-(Heading 3)[#my-topic-heading3]
+1. (Heading 1)[#my-topic-heading1]
+2. (Heading 2)[#my-topic-heading2]
+3. (Heading 3)[#my-topic-heading3]
 
 
 # My Topic Heading1
