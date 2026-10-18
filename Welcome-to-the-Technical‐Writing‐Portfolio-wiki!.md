@@ -44,10 +44,15 @@ y
 
 ### My Topic Heading3
 
-Steps.
+Ordered list
 1. Step 1
-2. Step 2
 1. Step 2
+1. Step 2
+
+Unordered list
+* Item 1
+* Item 2
+* Item 3
 
 [luigi](mailto:luigi.benetton@icloud.com)
 
