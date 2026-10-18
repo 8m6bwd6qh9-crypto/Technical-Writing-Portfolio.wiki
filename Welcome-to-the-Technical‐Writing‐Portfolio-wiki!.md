@@ -8,8 +8,8 @@
 
 Test table
 
-| colhead1 | colhead2 |
-| colrow1 | colrow2 |
+# | colhead1 | colhead2 |
+# | colrow1 | colrow2 |
 q
 w
 e
